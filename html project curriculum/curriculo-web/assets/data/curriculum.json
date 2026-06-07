@@ -1,0 +1,22 @@
+{
+  "nome": "João Ferreira Gomes Junior",
+  "cargo": "Analista de Sistemas em Formação",
+  "telefone": "(11) 99123-3116",
+  "email": "jfgomes@live.com",
+
+  "redes": {
+    "github": "",
+    "linkedin": "",
+    "youtube": "",
+    "instagram": ""
+  },
+
+  "habilidades": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "SQL",
+    "Git",
+    "GitHub"
+  ]
+}
